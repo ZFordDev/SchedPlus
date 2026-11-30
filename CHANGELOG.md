@@ -1,5 +1,8 @@
 # Changelog
 
+> [! NOTE]
+> This project is on hold. while feature rich its not easy to use and a new web based remake is being considered but still unsure. check back **2027** for updates 
+
 ## v0.9.4 (2026-10-21)
 
 ### Added
